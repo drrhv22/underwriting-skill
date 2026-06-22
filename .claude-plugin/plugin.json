@@ -1,0 +1,7 @@
+{
+  "name": "underwriting",
+  "version": "0.1.0",
+  "description": "Insurance underwriting decision-support skill: scores a submission against guidelines and recommends accept / refer / decline. Decision support only, not a system of record.",
+  "license": "MIT",
+  "keywords": ["insurance", "underwriting", "risk", "claude-skill"]
+}

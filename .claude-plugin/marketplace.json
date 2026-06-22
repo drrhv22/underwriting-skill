@@ -1,0 +1,11 @@
+{
+  "name": "underwriting-skill",
+  "owner": { "name": "drrhv22" },
+  "plugins": [
+    {
+      "name": "underwriting",
+      "source": "./",
+      "description": "Insurance underwriting decision-support skill."
+    }
+  ]
+}
